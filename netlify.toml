@@ -1,0 +1,12 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+# 单页应用路由回退：刷新子路径时返回 index.html
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
